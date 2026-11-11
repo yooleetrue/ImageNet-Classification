@@ -1,5 +1,5 @@
 experiment:
-  name: resnet50_imagenet_baseline
+  name: resnet50_imagenet_2node_baseline
   seed: 2026
   num_classes: 1000
 hardware:
@@ -34,8 +34,8 @@ precision:
 checkpoint:
   save_every: 5
   resume: null
-  output_dir: checkpoints/baseline
+  output_dir: checkpoints/baseline_2node
 logging:
-  output_dir: logs/baseline
-  metrics_file: results/baseline.csv
+  output_dir: logs/baseline_2node
+  metrics_file: results/baseline_2node.csv
   log_interval: 100
