@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 *.pth
 *.pt
-datasets/
+/datasets/
 checkpoints/
 logs/
 results/
