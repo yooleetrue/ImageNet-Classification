@@ -1,0 +1,41 @@
+experiment:
+  name: E2_mixup
+  seed: 2026
+  num_classes: 1000
+hardware:
+  gpu_ids: 0,1,2,3,4,5,6,7
+  world_size: 16
+  backend: nccl
+model:
+  name: resnet50
+  pretrained: false
+  input_size: 224
+data:
+  format: parquet
+  train_dir: datasets/hf_parquet/train
+  val_dir: datasets/hf_parquet/validation
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+training:
+  epochs: 90
+  batch_size_per_gpu: 64
+  global_batch_size: 1024
+  optimizer: sgd
+  learning_rate: 0.4
+  momentum: 0.9
+  weight_decay: 0.0001
+  warmup_epochs: 5
+  scheduler: cosine
+  label_smoothing: 0.0
+  mixup_alpha: 0.2
+precision:
+  mode: bf16
+checkpoint:
+  save_every: 5
+  resume: null
+  output_dir: checkpoints/E2_mixup
+logging:
+  output_dir: logs/E2_mixup
+  metrics_file: results/E2_mixup.csv
+  log_interval: 100
