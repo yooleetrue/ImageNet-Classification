@@ -192,3 +192,24 @@ checkpoints/E3_combined/best.pth
 3. E1 的类别级详细分析不代表其他三个模型的类别表现。
 4. 训练日志和独立验证指标分别保留，不混用。
 5. 外部上传图片没有 Ground Truth 时，只作为推理演示，不计入验证准确率。
+
+## Baseline 网络实现与代码来源
+
+本项目的 ResNet-50 网络通过 Torchvision 官方 API 构建：
+`torchvision.models.resnet50` 和 `ResNet50_Weights`。
+
+- 官方仓库：https://github.com/pytorch/vision
+- 官方许可证：BSD-3-Clause
+- ResNet-50 API：https://docs.pytorch.org/vision/main/models/generated/torchvision.models.resnet50.html
+
+本项目设置 `pretrained=false`，从头训练。
+
+本组自行实现的部分包括：
+- ImageNet Parquet 数据读取
+- PyTorch DDP 分布式训练
+- 训练器与实验配置
+- Label Smoothing 和 Mixup 消融实验
+- 完整验证与类别级评估
+- 图片推理和 Streamlit Dashboard
+
+说明：Torchvision 的 BSD-3-Clause 许可证适用于其对应代码，不代表本项目自研代码自动采用该许可证。本项目目前没有单独声明项目级许可证。ImageNet 数据集使用条件需另行遵守。
