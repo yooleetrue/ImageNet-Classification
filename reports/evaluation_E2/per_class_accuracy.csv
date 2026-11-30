@@ -1,0 +1,1001 @@
+class_id,class_name,samples,top1_correct,top1_accuracy,top5_correct,top5_accuracy
+782,"screen, CRT screen",50,6,12.0,40,80.0
+282,tiger cat,50,8,16.0,47,94.0
+620,"laptop, laptop computer",50,8,16.0,43,86.0
+836,sunglass,50,10,20.0,39,78.0
+818,"spotlight, spot",50,12,24.0,27,54.0
+885,velvet,50,12,24.0,27,54.0
+638,maillot,50,13,26.0,48,96.0
+600,"hook, claw",50,14,28.0,35,70.0
+899,water jug,50,14,28.0,46,92.0
+68,"sidewinder, horned rattlesnake, Crotalus cerastes",50,15,30.0,45,90.0
+493,"chiffonier, commode",50,15,30.0,33,66.0
+623,"letter opener, paper knife, paperknife",50,15,30.0,33,66.0
+810,space bar,50,15,30.0,45,90.0
+906,Windsor tie,50,15,30.0,33,66.0
+167,English foxhound,50,16,32.0,41,82.0
+240,Appenzeller,50,16,32.0,50,100.0
+482,cassette player,50,16,32.0,47,94.0
+664,monitor,50,16,32.0,45,90.0
+876,"tub, vat",50,16,32.0,44,88.0
+911,"wool, woolen, woollen",50,18,36.0,43,86.0
+504,coffee mug,50,19,38.0,42,84.0
+689,overskirt,50,19,38.0,41,82.0
+744,"projectile, missile",50,19,38.0,46,92.0
+358,"polecat, fitch, foulmart, foumart, Mustela putorius",50,20,40.0,45,90.0
+415,"bakery, bakeshop, bakehouse",50,20,40.0,37,74.0
+435,"bathtub, bathing tub, bath, tub",50,20,40.0,45,90.0
+639,"maillot, tank suit",50,20,40.0,45,90.0
+673,"mouse, computer mouse",50,20,40.0,43,86.0
+813,spatula,50,20,40.0,40,80.0
+838,"sunscreen, sunblock, sun blocker",50,20,40.0,43,86.0
+947,mushroom,50,20,40.0,48,96.0
+60,"night snake, Hypsiglena torquata",50,21,42.0,49,98.0
+73,"barn spider, Araneus cavaticus",50,21,42.0,49,98.0
+400,"academic gown, academic robe, judge's robe",50,21,42.0,47,94.0
+461,"breastplate, aegis, egis",50,21,42.0,47,94.0
+479,car wheel,50,21,42.0,46,92.0
+584,hair slide,50,21,42.0,33,66.0
+618,ladle,50,21,42.0,36,72.0
+633,"loupe, jeweler's loupe",50,21,42.0,32,64.0
+675,moving van,50,21,42.0,41,82.0
+728,plastic bag,50,21,42.0,33,66.0
+841,sweatshirt,50,21,42.0,39,78.0
+860,"tobacco shop, tobacconist shop, tobacconist",50,21,42.0,39,78.0
+987,corn,50,21,42.0,46,92.0
+356,weasel,50,22,44.0,49,98.0
+414,"backpack, back pack, knapsack, packsack, rucksack, haversack",50,22,44.0,35,70.0
+488,chain,50,22,44.0,43,86.0
+501,cloak,50,22,44.0,38,76.0
+516,cradle,50,22,44.0,42,84.0
+692,packet,50,22,44.0,39,78.0
+784,screwdriver,50,22,44.0,31,62.0
+799,sliding door,50,22,44.0,35,70.0
+848,tape player,50,22,44.0,45,90.0
+923,plate,50,22,44.0,41,82.0
+968,cup,50,22,44.0,37,74.0
+969,eggnog,50,22,44.0,33,66.0
+978,"seashore, coast, seacoast, sea-coast",50,22,44.0,38,76.0
+193,Australian terrier,50,23,46.0,45,90.0
+381,"spider monkey, Ateles geoffroyi",50,23,46.0,45,90.0
+657,missile,50,23,46.0,42,84.0
+733,pole,50,23,46.0,42,84.0
+748,purse,50,23,46.0,49,98.0
+883,vase,50,23,46.0,40,80.0
+961,dough,50,23,46.0,37,74.0
+999,"toilet tissue, toilet paper, bathroom tissue",50,23,46.0,40,80.0
+32,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",50,24,48.0,42,84.0
+740,power drill,50,24,48.0,37,74.0
+811,space heater,50,24,48.0,37,74.0
+998,"ear, spike, capitulum",50,24,48.0,48,96.0
+46,"green lizard, Lacerta viridis",50,25,50.0,48,96.0
+158,toy terrier,50,25,50.0,49,98.0
+163,"bloodhound, sleuthhound",50,25,50.0,42,84.0
+250,Siberian husky,50,25,50.0,50,100.0
+266,miniature poodle,50,25,50.0,45,90.0
+549,envelope,50,25,50.0,41,82.0
+567,"frying pan, frypan, skillet",50,25,50.0,42,84.0
+681,"notebook, notebook computer",50,25,50.0,43,86.0
+976,"promontory, headland, head, foreland",50,25,50.0,46,92.0
+36,terrapin,50,26,52.0,49,98.0
+248,"Eskimo dog, husky",50,26,52.0,48,96.0
+469,"caldron, cauldron",50,26,52.0,41,82.0
+499,"cleaver, meat cleaver, chopper",50,26,52.0,35,70.0
+524,cuirass,50,26,52.0,46,92.0
+526,desk,50,26,52.0,46,92.0
+541,"drum, membranophone, tympan",50,26,52.0,46,92.0
+556,"fire screen, fireguard",50,26,52.0,36,72.0
+558,"flute, transverse flute",50,26,52.0,44,88.0
+585,hair spray,50,26,52.0,43,86.0
+590,"hand-held computer, hand-held microcomputer",50,26,52.0,42,84.0
+656,minivan,50,26,52.0,44,88.0
+742,printer,50,26,52.0,45,90.0
+764,rifle,50,26,52.0,41,82.0
+837,"sunglasses, dark glasses, shades",50,26,52.0,39,78.0
+62,"rock python, rock snake, Python sebae",50,27,54.0,41,82.0
+66,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",50,27,54.0,47,94.0
+271,"red wolf, maned wolf, Canis rufus, Canis niger",50,27,54.0,48,96.0
+285,Egyptian cat,50,27,54.0,45,90.0
+412,"ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",50,27,54.0,42,84.0
+478,carton,50,27,54.0,36,72.0
+542,drumstick,50,27,54.0,42,84.0
+635,magnetic compass,50,27,54.0,40,80.0
+762,"restaurant, eating house, eating place, eatery",50,27,54.0,35,70.0
+827,stove,50,27,54.0,41,82.0
+846,table lamp,50,27,54.0,46,92.0
+165,black-and-tan coonhound,50,28,56.0,46,92.0
+312,cricket,50,28,56.0,49,98.0
+380,"titi, titi monkey",50,28,56.0,48,96.0
+402,acoustic guitar,50,28,56.0,43,86.0
+418,"ballpoint, ballpoint pen, ballpen, Biro",50,28,56.0,47,94.0
+463,"bucket, pail",50,28,56.0,43,86.0
+464,buckle,50,28,56.0,34,68.0
+519,crate,50,28,56.0,43,86.0
+624,library,50,28,56.0,44,88.0
+631,lotion,50,28,56.0,45,90.0
+650,"microphone, mike",50,28,56.0,41,82.0
+691,oxygen mask,50,28,56.0,44,88.0
+705,"passenger car, coach, carriage",50,28,56.0,46,92.0
+718,pier,50,28,56.0,46,92.0
+725,"pitcher, ewer",50,28,56.0,44,88.0
+729,plate rack,50,28,56.0,38,76.0
+731,"plunger, plumber's helper",50,28,56.0,39,78.0
+893,"wallet, billfold, notecase, pocketbook",50,28,56.0,43,86.0
+898,water bottle,50,28,56.0,39,78.0
+907,wine bottle,50,28,56.0,46,92.0
+909,wok,50,28,56.0,47,94.0
+925,consomme,50,28,56.0,45,90.0
+970,alp,50,28,56.0,47,94.0
+975,"lakeside, lakeshore",50,28,56.0,42,84.0
+277,"red fox, Vulpes vulpes",50,29,58.0,47,94.0
+348,"ram, tup",50,29,58.0,49,98.0
+454,"bookshop, bookstore, bookstall",50,29,58.0,43,86.0
+527,desktop computer,50,29,58.0,48,96.0
+539,"doormat, welcome mat",50,29,58.0,45,90.0
+577,"gong, tam-tam",50,29,58.0,47,94.0
+622,"lens cap, lens cover",50,29,58.0,43,86.0
+662,modem,50,29,58.0,38,76.0
+663,monastery,50,29,58.0,45,90.0
+809,soup bowl,50,29,58.0,47,94.0
+826,"stopwatch, stop watch",50,29,58.0,46,92.0
+865,toyshop,50,29,58.0,44,88.0
+972,"cliff, drop, drop-off",50,29,58.0,50,100.0
+977,"sandbar, sand bar",50,29,58.0,49,98.0
+35,mud turtle,50,30,60.0,46,92.0
+74,"garden spider, Aranea diademata",50,30,60.0,49,98.0
+226,briard,50,30,60.0,40,80.0
+311,"grasshopper, hopper",50,30,60.0,48,96.0
+345,ox,50,30,60.0,47,94.0
+385,"Indian elephant, Elephas maximus",50,30,60.0,47,94.0
+438,beaker,50,30,60.0,37,74.0
+459,"brassiere, bra, bandeau",50,30,60.0,39,78.0
+470,"candle, taper, wax light",50,30,60.0,40,80.0
+485,CD player,50,30,60.0,44,88.0
+534,"dishwasher, dish washer, dishwashing machine",50,30,60.0,40,80.0
+596,hatchet,50,30,60.0,43,86.0
+643,mask,50,30,60.0,43,86.0
+790,shopping basket,50,30,60.0,45,90.0
+804,soap dispenser,50,30,60.0,43,86.0
+834,"suit, suit of clothes",50,30,60.0,43,86.0
+844,"switch, electric switch, electrical switch",50,30,60.0,47,94.0
+845,syringe,50,30,60.0,42,84.0
+921,"book jacket, dust cover, dust jacket, dust wrapper",50,30,60.0,46,92.0
+40,"American chameleon, anole, Anolis carolinensis",50,31,62.0,50,100.0
+54,"hognose snake, puff adder, sand viper",50,31,62.0,41,82.0
+173,"Ibizan hound, Ibizan Podenco",50,31,62.0,48,96.0
+231,collie,50,31,62.0,48,96.0
+371,"patas, hussar monkey, Erythrocebus patas",50,31,62.0,46,92.0
+413,"assault rifle, assault gun",50,31,62.0,46,92.0
+422,barbell,50,31,62.0,47,94.0
+424,barbershop,50,31,62.0,46,92.0
+443,bib,50,31,62.0,41,82.0
+445,"bikini, two-piece",50,31,62.0,45,90.0
+447,"binoculars, field glasses, opera glasses",50,31,62.0,44,88.0
+505,coffeepot,50,31,62.0,46,92.0
+536,"dock, dockage, docking facility",50,31,62.0,48,96.0
+599,honeycomb,50,31,62.0,45,90.0
+601,"hoopskirt, crinoline",50,31,62.0,45,90.0
+632,"loudspeaker, speaker, speaker unit, loudspeaker system, speaker system",50,31,62.0,40,80.0
+651,"microwave, microwave oven",50,31,62.0,44,88.0
+686,oil filter,50,31,62.0,43,86.0
+697,"pajama, pyjama, pj's, jammies",50,31,62.0,47,94.0
+706,"patio, terrace",50,31,62.0,45,90.0
+708,"pedestal, plinth, footstall",50,31,62.0,46,92.0
+745,projector,50,31,62.0,44,88.0
+754,"radio, wireless",50,31,62.0,47,94.0
+772,safety pin,50,31,62.0,45,90.0
+817,"sports car, sport car",50,31,62.0,49,98.0
+835,sundial,50,31,62.0,43,86.0
+864,"tow truck, tow car, wrecker",50,31,62.0,48,96.0
+869,trench coat,50,31,62.0,41,82.0
+887,vestment,50,31,62.0,46,92.0
+901,whiskey jug,50,31,62.0,40,80.0
+910,wooden spoon,50,31,62.0,46,92.0
+930,French loaf,50,31,62.0,44,88.0
+966,red wine,50,31,62.0,44,88.0
+26,"common newt, Triturus vulgaris",50,32,64.0,48,96.0
+108,"sea anemone, anemone",50,32,64.0,47,94.0
+124,"crayfish, crawfish, crawdad, crawdaddy",50,32,64.0,48,96.0
+265,toy poodle,50,32,64.0,48,96.0
+281,"tabby, tabby cat",50,32,64.0,46,92.0
+304,"leaf beetle, chrysomelid",50,32,64.0,50,100.0
+341,"hog, pig, grunter, squealer, Sus scrofa",50,32,64.0,45,90.0
+374,langur,50,32,64.0,46,92.0
+386,"African elephant, Loxodonta africana",50,32,64.0,50,100.0
+409,analog clock,50,32,64.0,48,96.0
+427,"barrel, cask",50,32,64.0,46,92.0
+434,bath towel,50,32,64.0,42,84.0
+465,bulletproof vest,50,32,64.0,45,90.0
+502,"clog, geta, patten, sabot",50,32,64.0,47,94.0
+523,crutch,50,32,64.0,39,78.0
+572,goblet,50,32,64.0,46,92.0
+677,nail,50,32,64.0,40,80.0
+778,"scale, weighing machine",50,32,64.0,43,86.0
+794,shower curtain,50,32,64.0,40,80.0
+806,sock,50,32,64.0,41,82.0
+824,stole,50,32,64.0,47,94.0
+828,strainer,50,32,64.0,44,88.0
+830,stretcher,50,32,64.0,41,82.0
+908,wing,50,32,64.0,50,100.0
+960,"chocolate sauce, chocolate syrup",50,32,64.0,45,90.0
+55,"green snake, grass snake",50,33,66.0,48,96.0
+170,Irish wolfhound,50,33,66.0,45,90.0
+179,"Staffordshire bullterrier, Staffordshire bull terrier",50,33,66.0,49,98.0
+246,Great Dane,50,33,66.0,48,96.0
+272,"coyote, prairie wolf, brush wolf, Canis latrans",50,33,66.0,44,88.0
+302,"ground beetle, carabid beetle",50,33,66.0,49,98.0
+390,eel,50,33,66.0,47,94.0
+453,bookcase,50,33,66.0,45,90.0
+468,"cab, hack, taxi, taxicab",50,33,66.0,46,92.0
+481,cassette,50,33,66.0,46,92.0
+587,hammer,50,33,66.0,45,90.0
+647,measuring cup,50,33,66.0,44,88.0
+648,"medicine chest, medicine cabinet",50,33,66.0,44,88.0
+655,"miniskirt, mini",50,33,66.0,44,88.0
+660,"mobile home, manufactured home",50,33,66.0,44,88.0
+698,palace,50,33,66.0,47,94.0
+712,Petri dish,50,33,66.0,42,84.0
+743,"prison, prison house",50,33,66.0,44,88.0
+767,"rubber eraser, rubber, pencil eraser",50,33,66.0,43,86.0
+797,sleeping bag,50,33,66.0,41,82.0
+808,sombrero,50,33,66.0,46,92.0
+839,suspension bridge,50,33,66.0,48,96.0
+856,"thresher, thrasher, threshing machine",50,33,66.0,47,94.0
+868,tray,50,33,66.0,39,78.0
+905,window shade,50,33,66.0,45,90.0
+928,"ice cream, icecream",50,33,66.0,48,96.0
+949,strawberry,50,33,66.0,46,92.0
+34,"leatherback turtle, leatherback, leathery turtle, Dermochelys coriacea",50,34,68.0,45,90.0
+44,alligator lizard,50,34,68.0,45,90.0
+175,"otterhound, otter hound",50,34,68.0,46,92.0
+187,Yorkshire terrier,50,34,68.0,46,92.0
+201,"silky terrier, Sydney silky",50,34,68.0,48,96.0
+264,"Cardigan, Cardigan Welsh corgi",50,34,68.0,49,98.0
+280,"grey fox, gray fox, Urocyon cinereoargenteus",50,34,68.0,48,96.0
+349,"bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis",50,34,68.0,50,100.0
+442,"bell cote, bell cot",50,34,68.0,49,98.0
+460,"breakwater, groin, groyne, mole, bulwark, seawall, jetty",50,34,68.0,44,88.0
+462,broom,50,34,68.0,44,88.0
+503,cocktail shaker,50,34,68.0,42,84.0
+509,"confectionery, confectionary, candy store",50,34,68.0,47,94.0
+529,"diaper, nappy, napkin",50,34,68.0,44,88.0
+531,digital watch,50,34,68.0,43,86.0
+578,gown,50,34,68.0,49,98.0
+582,"grocery store, grocery, food market, market",50,34,68.0,45,90.0
+588,hamper,50,34,68.0,44,88.0
+589,"hand blower, blow dryer, blow drier, hair dryer, hair drier",50,34,68.0,39,78.0
+652,military uniform,50,34,68.0,44,88.0
+665,moped,50,34,68.0,49,98.0
+700,paper towel,50,34,68.0,42,84.0
+710,pencil sharpener,50,34,68.0,44,88.0
+735,poncho,50,34,68.0,42,84.0
+737,"pop bottle, soda bottle",50,34,68.0,48,96.0
+747,"punching bag, punch bag, punching ball, punchball",50,34,68.0,42,84.0
+750,"quilt, comforter, comfort, puff",50,34,68.0,47,94.0
+773,"saltshaker, salt shaker",50,34,68.0,46,92.0
+775,sarong,50,34,68.0,43,86.0
+776,"sax, saxophone",50,34,68.0,44,88.0
+851,"television, television system",50,34,68.0,46,92.0
+855,thimble,50,34,68.0,42,84.0
+892,wall clock,50,34,68.0,45,90.0
+904,window screen,50,34,68.0,40,80.0
+962,"meat loaf, meatloaf",50,34,68.0,45,90.0
+59,vine snake,50,35,70.0,42,84.0
+64,green mamba,50,35,70.0,49,98.0
+120,fiddler crab,50,35,70.0,45,90.0
+196,miniature schnauzer,50,35,70.0,45,90.0
+204,"Lhasa, Lhasa apso",50,35,70.0,48,96.0
+269,"timber wolf, grey wolf, gray wolf, Canis lupus",50,35,70.0,47,94.0
+278,"kit fox, Vulpes macrotis",50,35,70.0,49,98.0
+287,"lynx, catamount",50,35,70.0,45,90.0
+406,altar,50,35,70.0,49,98.0
+423,barber chair,50,35,70.0,49,98.0
+436,"beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",50,35,70.0,45,90.0
+446,"binder, ring-binder",50,35,70.0,47,94.0
+452,"bonnet, poke bonnet",50,35,70.0,44,88.0
+492,chest,50,35,70.0,42,84.0
+513,"cornet, horn, trumpet, trump",50,35,70.0,50,100.0
+636,"mailbag, postbag",50,35,70.0,46,92.0
+653,milk can,50,35,70.0,41,82.0
+676,muzzle,50,35,70.0,43,86.0
+678,neck brace,50,35,70.0,39,78.0
+683,"oboe, hautboy, hautbois",50,35,70.0,48,96.0
+717,"pickup, pickup truck",50,35,70.0,46,92.0
+741,"prayer rug, prayer mat",50,35,70.0,45,90.0
+787,"shield, buckler",50,35,70.0,42,84.0
+792,shovel,50,35,70.0,43,86.0
+798,"slide rule, slipstick",50,35,70.0,46,92.0
+842,"swimming trunks, bathing trunks",50,35,70.0,46,92.0
+879,umbrella,50,35,70.0,44,88.0
+917,comic book,50,35,70.0,47,94.0
+935,mashed potato,50,35,70.0,44,88.0
+49,"African crocodile, Nile crocodile, Crocodylus niloticus",50,36,72.0,45,90.0
+58,water snake,50,36,72.0,46,92.0
+77,"wolf spider, hunting spider",50,36,72.0,50,100.0
+101,tusker,50,36,72.0,48,96.0
+151,Chihuahua,50,36,72.0,46,92.0
+168,redbone,50,36,72.0,47,94.0
+185,Norfolk terrier,50,36,72.0,45,90.0
+220,Sussex spaniel,50,36,72.0,47,94.0
+222,kuvasz,50,36,72.0,48,96.0
+230,"Shetland sheepdog, Shetland sheep dog, Shetland",50,36,72.0,48,96.0
+238,Greater Swiss Mountain dog,50,36,72.0,49,98.0
+353,gazelle,50,36,72.0,49,98.0
+437,"beacon, lighthouse, beacon light, pharos",50,36,72.0,47,94.0
+473,"can opener, tin opener",50,36,72.0,42,84.0
+477,"carpenter's kit, tool kit",50,36,72.0,42,84.0
+484,catamaran,50,36,72.0,50,100.0
+489,chainlink fence,50,36,72.0,43,86.0
+498,"cinema, movie theater, movie theatre, movie house, picture palace",50,36,72.0,43,86.0
+514,cowboy boot,50,36,72.0,44,88.0
+520,"crib, cot",50,36,72.0,50,100.0
+579,"grand piano, grand",50,36,72.0,49,98.0
+597,holster,50,36,72.0,42,84.0
+608,"jean, blue jean, denim",50,36,72.0,40,80.0
+619,"lampshade, lamp shade",50,36,72.0,45,90.0
+626,"lighter, light, igniter, ignitor",50,36,72.0,44,88.0
+634,"lumbermill, sawmill",50,36,72.0,43,86.0
+644,matchstick,50,36,72.0,46,92.0
+658,mitten,50,36,72.0,45,90.0
+696,paintbrush,50,36,72.0,44,88.0
+702,"parallel bars, bars",50,36,72.0,49,98.0
+758,reel,50,36,72.0,44,88.0
+777,scabbard,50,36,72.0,48,96.0
+823,stethoscope,50,36,72.0,45,90.0
+857,throne,50,36,72.0,43,86.0
+875,trombone,50,36,72.0,47,94.0
+964,potpie,50,36,72.0,46,92.0
+967,espresso,50,36,72.0,47,94.0
+997,bolete,50,36,72.0,48,96.0
+65,sea snake,50,37,74.0,44,88.0
+86,partridge,50,37,74.0,50,100.0
+119,"rock crab, Cancer irroratus",50,37,74.0,47,94.0
+155,Shih-Tzu,50,37,74.0,47,94.0
+166,"Walker hound, Walker foxhound",50,37,74.0,49,98.0
+186,Norwich terrier,50,37,74.0,50,100.0
+188,wire-haired fox terrier,50,37,74.0,49,98.0
+227,kelpie,50,37,74.0,49,98.0
+241,EntleBucher,50,37,74.0,49,98.0
+303,"long-horned beetle, longicorn, longicorn beetle",50,37,74.0,48,96.0
+377,marmoset,50,37,74.0,46,92.0
+408,"amphibian, amphibious vehicle",50,37,74.0,48,96.0
+421,"bannister, banister, balustrade, balusters, handrail",50,37,74.0,47,94.0
+440,beer bottle,50,37,74.0,47,94.0
+455,bottlecap,50,37,74.0,44,88.0
+456,bow,50,37,74.0,43,86.0
+497,"church, church building",50,37,74.0,46,92.0
+508,"computer keyboard, keypad",50,37,74.0,44,88.0
+517,crane2,50,37,74.0,49,98.0
+530,digital clock,50,37,74.0,47,94.0
+544,Dutch oven,50,37,74.0,46,92.0
+598,"home theater, home theatre",50,37,74.0,49,98.0
+615,knee pad,50,37,74.0,43,86.0
+695,padlock,50,37,74.0,46,92.0
+711,"perfume, essence",50,37,74.0,48,96.0
+751,"racer, race car, racing car",50,37,74.0,47,94.0
+759,reflex camera,50,37,74.0,47,94.0
+789,shoji,50,37,74.0,47,94.0
+819,stage,50,37,74.0,45,90.0
+852,tennis ball,50,37,74.0,46,92.0
+859,toaster,50,37,74.0,42,84.0
+861,toilet seat,50,37,74.0,47,94.0
+871,trimaran,50,37,74.0,49,98.0
+872,tripod,50,37,74.0,46,92.0
+889,"violin, fiddle",50,37,74.0,46,92.0
+894,"wardrobe, closet, press",50,37,74.0,46,92.0
+931,"bagel, beigel",50,37,74.0,45,90.0
+943,"cucumber, cuke",50,37,74.0,47,94.0
+7,cock,50,38,76.0,47,94.0
+52,"thunder snake, worm snake, Carphophis amoenus",50,38,76.0,47,94.0
+78,tick,50,38,76.0,42,84.0
+103,"platypus, duckbill, duckbilled platypus, duck-billed platypus, Ornithorhynchus anatinus",50,38,76.0,44,88.0
+134,crane,50,38,76.0,48,96.0
+202,soft-coated wheaten terrier,50,38,76.0,48,96.0
+233,"Bouvier des Flandres, Bouviers des Flandres",50,38,76.0,45,90.0
+236,"Doberman, Doberman pinscher",50,38,76.0,49,98.0
+242,boxer,50,38,76.0,50,100.0
+257,Great Pyrenees,50,38,76.0,47,94.0
+273,"dingo, warrigal, warragal, Canis dingo",50,38,76.0,44,88.0
+297,"sloth bear, Melursus ursinus, Ursus ursinus",50,38,76.0,47,94.0
+298,mongoose,50,38,76.0,45,90.0
+309,bee,50,38,76.0,49,98.0
+313,"walking stick, walkingstick, stick insect",50,38,76.0,49,98.0
+359,"black-footed ferret, ferret, Mustela nigripes",50,38,76.0,48,96.0
+411,apron,50,38,76.0,43,86.0
+428,"barrow, garden cart, lawn cart, wheelbarrow",50,38,76.0,45,90.0
+441,beer glass,50,38,76.0,47,94.0
+467,"butcher shop, meat market",50,38,76.0,46,92.0
+474,cardigan,50,38,76.0,44,88.0
+506,"coil, spiral, volute, whorl, helix",50,38,76.0,46,92.0
+507,combination lock,50,38,76.0,47,94.0
+543,dumbbell,50,38,76.0,47,94.0
+553,"file, file cabinet, filing cabinet",50,38,76.0,49,98.0
+557,"flagpole, flagstaff",50,38,76.0,47,94.0
+559,folding chair,50,38,76.0,43,86.0
+602,"horizontal bar, high bar",50,38,76.0,47,94.0
+715,pickelhaube,50,38,76.0,47,94.0
+749,"quill, quill pen",50,38,76.0,46,92.0
+753,radiator,50,38,76.0,46,92.0
+760,"refrigerator, icebox",50,38,76.0,47,94.0
+774,sandal,50,38,76.0,43,86.0
+815,"spider web, spider's web",50,38,76.0,48,96.0
+858,tile roof,50,38,76.0,46,92.0
+902,whistle,50,38,76.0,45,90.0
+912,"worm fence, snake fence, snake-rail fence, Virginia fence",50,38,76.0,46,92.0
+914,yawl,50,38,76.0,49,98.0
+939,"zucchini, courgette",50,38,76.0,50,100.0
+942,butternut squash,50,38,76.0,44,88.0
+973,coral reef,50,38,76.0,48,96.0
+979,"valley, vale",50,38,76.0,48,96.0
+27,eft,50,39,78.0,46,92.0
+39,"common iguana, iguana, Iguana iguana",50,39,78.0,49,98.0
+47,"African chameleon, Chamaeleo chamaeleon",50,39,78.0,46,92.0
+67,"diamondback, diamondback rattlesnake, Crotalus adamanteus",50,39,78.0,48,96.0
+106,wombat,50,39,78.0,45,90.0
+118,"Dungeness crab, Cancer magister",50,39,78.0,48,96.0
+126,isopod,50,39,78.0,41,82.0
+161,"basset, basset hound",50,39,78.0,48,96.0
+180,"American Staffordshire terrier, Staffordshire terrier, American pit bull terrier, pit bull terrier",50,39,78.0,47,94.0
+184,Irish terrier,50,39,78.0,47,94.0
+200,"Tibetan terrier, chrysanthemum dog",50,39,78.0,50,100.0
+211,"vizsla, Hungarian pointer",50,39,78.0,48,96.0
+224,groenendael,50,39,78.0,47,94.0
+237,miniature pinscher,50,39,78.0,45,90.0
+249,"malamute, malemute, Alaskan malamute",50,39,78.0,49,98.0
+290,"jaguar, panther, Panthera onca, Felis onca",50,39,78.0,47,94.0
+369,"siamang, Hylobates syndactylus, Symphalangus syndactylus",50,39,78.0,47,94.0
+378,"capuchin, ringtail, Cebus capucinus",50,39,78.0,46,92.0
+395,"gar, garfish, garpike, billfish, Lepisosteus osseus",50,39,78.0,42,84.0
+405,"airship, dirigible",50,39,78.0,41,82.0
+419,Band Aid,50,39,78.0,44,88.0
+429,baseball,50,39,78.0,48,96.0
+431,bassinet,50,39,78.0,45,90.0
+457,"bow tie, bow-tie, bowtie",50,39,78.0,45,90.0
+487,"cellular telephone, cellular phone, cellphone, cell, mobile phone",50,39,78.0,45,90.0
+490,"chain mail, ring mail, mail, chain armor, chain armour, ring armor, ring armour",50,39,78.0,46,92.0
+494,"chime, bell, gong",50,39,78.0,46,92.0
+515,"cowboy hat, ten-gallon hat",50,39,78.0,44,88.0
+525,"dam, dike, dyke",50,39,78.0,45,90.0
+532,"dining table, board",50,39,78.0,45,90.0
+538,dome,50,39,78.0,49,98.0
+546,electric guitar,50,39,78.0,48,96.0
+581,"grille, radiator grille",50,39,78.0,45,90.0
+586,half track,50,39,78.0,46,92.0
+595,"harvester, reaper",50,39,78.0,49,98.0
+627,"limousine, limo",50,39,78.0,47,94.0
+629,"lipstick, lip rouge",50,39,78.0,48,96.0
+641,maraca,50,39,78.0,48,96.0
+667,mortarboard,50,39,78.0,47,94.0
+693,"paddle, boat paddle",50,39,78.0,49,98.0
+703,park bench,50,39,78.0,43,86.0
+709,"pencil box, pencil case",50,39,78.0,49,98.0
+714,"pick, plectrum, plectron",50,39,78.0,47,94.0
+721,pillow,50,39,78.0,47,94.0
+724,"pirate, pirate ship",50,39,78.0,48,96.0
+730,"plow, plough",50,39,78.0,47,94.0
+756,rain barrel,50,39,78.0,49,98.0
+769,"rule, ruler",50,39,78.0,46,92.0
+796,ski mask,50,39,78.0,49,98.0
+884,vault,50,39,78.0,47,94.0
+888,viaduct,50,39,78.0,47,94.0
+891,waffle iron,50,39,78.0,44,88.0
+919,street sign,50,39,78.0,47,94.0
+924,guacamole,50,39,78.0,50,100.0
+5,"electric ray, crampfish, numbfish, torpedo",50,40,80.0,46,92.0
+42,agama,50,40,80.0,47,94.0
+112,conch,50,40,80.0,46,92.0
+153,"Maltese dog, Maltese terrier, Maltese",50,40,80.0,47,94.0
+176,"Saluki, gazelle hound",50,40,80.0,49,98.0
+189,Lakeland terrier,50,40,80.0,48,96.0
+192,"cairn, cairn terrier",50,40,80.0,49,98.0
+197,giant schnauzer,50,40,80.0,50,100.0
+206,curly-coated retriever,50,40,80.0,49,98.0
+221,Irish water spaniel,50,40,80.0,48,96.0
+288,"leopard, Panthera pardus",50,40,80.0,50,100.0
+319,"dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk",50,40,80.0,50,100.0
+337,beaver,50,40,80.0,49,98.0
+368,"gibbon, Hylobates lar",50,40,80.0,45,90.0
+373,macaque,50,40,80.0,45,90.0
+382,"squirrel monkey, Saimiri sciureus",50,40,80.0,46,92.0
+383,"Madagascar cat, ring-tailed lemur, Lemur catta",50,40,80.0,49,98.0
+433,"bathing cap, swimming cap",50,40,80.0,47,94.0
+451,"bolo tie, bolo, bola tie, bola",50,40,80.0,47,94.0
+480,"cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM",50,40,80.0,46,92.0
+483,castle,50,40,80.0,45,90.0
+540,"drilling platform, offshore rig",50,40,80.0,47,94.0
+550,espresso maker,50,40,80.0,48,96.0
+566,"French horn, horn",50,40,80.0,50,100.0
+575,"golfcart, golf cart",50,40,80.0,46,92.0
+592,"hard disc, hard disk, fixed disk",50,40,80.0,47,94.0
+605,iPod,50,40,80.0,47,94.0
+630,Loafer,50,40,80.0,48,96.0
+642,"marimba, xylophone",50,40,80.0,48,96.0
+671,"mountain bike, all-terrain bike, off-roader",50,40,80.0,49,98.0
+738,"pot, flowerpot",50,40,80.0,46,92.0
+765,"rocking chair, rocker",50,40,80.0,46,92.0
+780,schooner,50,40,80.0,50,100.0
+807,"solar dish, solar collector, solar furnace",50,40,80.0,45,90.0
+825,stone wall,50,40,80.0,46,92.0
+843,swing,50,40,80.0,49,98.0
+881,"upright, upright piano",50,40,80.0,47,94.0
+981,"ballplayer, baseball player",50,40,80.0,50,100.0
+2,"great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",50,41,82.0,49,98.0
+3,"tiger shark, Galeocerdo cuvieri",50,41,82.0,48,96.0
+8,hen,50,41,82.0,50,100.0
+21,kite,50,41,82.0,49,98.0
+30,"bullfrog, Rana catesbeiana",50,41,82.0,45,90.0
+33,"loggerhead, loggerhead turtle, Caretta caretta",50,41,82.0,47,94.0
+45,"Gila monster, Heloderma suspectum",50,41,82.0,46,92.0
+57,"garter snake, grass snake",50,41,82.0,50,100.0
+63,"Indian cobra, Naja naja",50,41,82.0,49,98.0
+79,centipede,50,41,82.0,47,94.0
+114,slug,50,41,82.0,47,94.0
+121,"king crab, Alaska crab, Alaskan king crab, Alaska king crab, Paralithodes camtschatica",50,41,82.0,49,98.0
+123,"spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish",50,41,82.0,47,94.0
+150,sea lion,50,41,82.0,48,96.0
+152,Japanese spaniel,50,41,82.0,49,98.0
+172,whippet,50,41,82.0,49,98.0
+191,"Airedale, Airedale terrier",50,41,82.0,46,92.0
+212,English setter,50,41,82.0,49,98.0
+213,"Irish setter, red setter",50,41,82.0,47,94.0
+219,"cocker spaniel, English cocker spaniel, cocker",50,41,82.0,48,96.0
+295,"American black bear, black bear, Ursus americanus, Euarctos americanus",50,41,82.0,50,100.0
+305,dung beetle,50,41,82.0,49,98.0
+310,"ant, emmet, pismire",50,41,82.0,46,92.0
+315,"mantis, mantid",50,41,82.0,48,96.0
+329,"sea cucumber, holothurian",50,41,82.0,44,88.0
+330,"wood rabbit, cottontail, cottontail rabbit",50,41,82.0,49,98.0
+335,"fox squirrel, eastern fox squirrel, Sciurus niger",50,41,82.0,47,94.0
+342,"wild boar, boar, Sus scrofa",50,41,82.0,50,100.0
+360,otter,50,41,82.0,49,98.0
+389,"barracouta, snoek",50,41,82.0,46,92.0
+403,"aircraft carrier, carrier, flattop, attack aircraft carrier",50,41,82.0,49,98.0
+511,convertible,50,41,82.0,50,100.0
+551,face powder,50,41,82.0,46,92.0
+563,fountain pen,50,41,82.0,48,96.0
+580,"greenhouse, nursery, glasshouse",50,41,82.0,49,98.0
+591,"handkerchief, hankie, hanky, hankey",50,41,82.0,47,94.0
+609,"jeep, landrover",50,41,82.0,46,92.0
+617,"lab coat, laboratory coat",50,41,82.0,48,96.0
+637,"mailbox, letter box",50,41,82.0,48,96.0
+666,mortar,50,41,82.0,48,96.0
+669,mosquito net,50,41,82.0,49,98.0
+674,mousetrap,50,41,82.0,49,98.0
+690,oxcart,50,41,82.0,48,96.0
+707,"pay-phone, pay-station",50,41,82.0,47,94.0
+720,pill bottle,50,41,82.0,48,96.0
+746,"puck, hockey puck",50,41,82.0,50,100.0
+752,"racket, racquet",50,41,82.0,46,92.0
+770,running shoe,50,41,82.0,47,94.0
+791,shopping cart,50,41,82.0,46,92.0
+849,teapot,50,41,82.0,50,100.0
+854,"theater curtain, theatre curtain",50,41,82.0,48,96.0
+862,torch,50,41,82.0,46,92.0
+866,tractor,50,41,82.0,49,98.0
+877,turnstile,50,41,82.0,47,94.0
+880,"unicycle, monocycle",50,41,82.0,47,94.0
+920,"traffic light, traffic signal, stoplight",50,41,82.0,47,94.0
+929,"ice lolly, lolly, lollipop, popsicle",50,41,82.0,47,94.0
+932,pretzel,50,41,82.0,48,96.0
+951,lemon,50,41,82.0,48,96.0
+963,"pizza, pizza pie",50,41,82.0,46,92.0
+982,"groom, bridegroom",50,41,82.0,47,94.0
+4,"hammerhead, hammerhead shark",50,42,84.0,50,100.0
+6,stingray,50,42,84.0,48,96.0
+56,"king snake, kingsnake",50,42,84.0,47,94.0
+81,ptarmigan,50,42,84.0,48,96.0
+99,goose,50,42,84.0,50,100.0
+117,"chambered nautilus, pearly nautilus, nautilus",50,42,84.0,46,92.0
+194,"Dandie Dinmont, Dandie Dinmont terrier",50,42,84.0,46,92.0
+199,"Scotch terrier, Scottish terrier, Scottie",50,42,84.0,49,98.0
+205,flat-coated retriever,50,42,84.0,49,98.0
+209,Chesapeake Bay retriever,50,42,84.0,49,98.0
+210,German short-haired pointer,50,42,84.0,48,96.0
+235,"German shepherd, German shepherd dog, German police dog, alsatian",50,42,84.0,50,100.0
+314,"cockroach, roach",50,42,84.0,43,86.0
+318,"lacewing, lacewing fly",50,42,84.0,47,94.0
+357,mink,50,42,84.0,48,96.0
+391,"coho, cohoe, coho salmon, blue jack, silver salmon, Oncorhynchus kisutch",50,42,84.0,49,98.0
+394,sturgeon,50,42,84.0,49,98.0
+398,abacus,50,42,84.0,43,86.0
+416,"balance beam, beam",50,42,84.0,50,100.0
+449,boathouse,50,42,84.0,49,98.0
+495,"china cabinet, china closet",50,42,84.0,49,98.0
+521,Crock Pot,50,42,84.0,44,88.0
+545,"electric fan, blower",50,42,84.0,46,92.0
+564,four-poster,50,42,84.0,49,98.0
+571,"gas pump, gasoline pump, petrol pump, island dispenser",50,42,84.0,46,92.0
+613,joystick,50,42,84.0,49,98.0
+616,knot,50,42,84.0,45,90.0
+654,minibus,50,42,84.0,49,98.0
+699,"panpipe, pandean pipe, syrinx",50,42,84.0,47,94.0
+761,"remote control, remote",50,42,84.0,48,96.0
+786,sewing machine,50,42,84.0,47,94.0
+788,"shoe shop, shoe-shop, shoe store",50,42,84.0,47,94.0
+795,ski,50,42,84.0,47,94.0
+803,"snowplow, snowplough",50,42,84.0,48,96.0
+895,"warplane, military plane",50,42,84.0,48,96.0
+897,"washer, automatic washer, washing machine",50,42,84.0,46,92.0
+926,"hot pot, hotpot",50,42,84.0,48,96.0
+941,acorn squash,50,42,84.0,50,100.0
+944,"artichoke, globe artichoke",50,42,84.0,49,98.0
+950,orange,50,42,84.0,47,94.0
+958,hay,50,42,84.0,48,96.0
+980,volcano,50,42,84.0,47,94.0
+37,"box turtle, box tortoise",50,43,86.0,50,100.0
+43,"frilled lizard, Chlamydosaurus kingi",50,43,86.0,48,96.0
+61,"boa constrictor, Constrictor constrictor",50,43,86.0,48,96.0
+75,"black widow, Latrodectus mactans",50,43,86.0,48,96.0
+104,"wallaby, brush kangaroo",50,43,86.0,48,96.0
+113,snail,50,43,86.0,46,92.0
+122,"American lobster, Northern lobster, Maine lobster, Homarus americanus",50,43,86.0,49,98.0
+142,dowitcher,50,43,86.0,50,100.0
+147,"grey whale, gray whale, devilfish, Eschrichtius gibbosus, Eschrichtius robustus",50,43,86.0,47,94.0
+149,"dugong, Dugong dugon",50,43,86.0,45,90.0
+154,"Pekinese, Pekingese, Peke",50,43,86.0,48,96.0
+171,Italian greyhound,50,43,86.0,48,96.0
+198,standard schnauzer,50,43,86.0,50,100.0
+223,schipperke,50,43,86.0,48,96.0
+232,Border collie,50,43,86.0,49,98.0
+243,bull mastiff,50,43,86.0,49,98.0
+252,"affenpinscher, monkey pinscher, monkey dog",50,43,86.0,48,96.0
+256,"Newfoundland, Newfoundland dog",50,43,86.0,49,98.0
+331,hare,50,43,86.0,49,98.0
+338,"guinea pig, Cavia cobaya",50,43,86.0,48,96.0
+352,"impala, Aepyceros melampus",50,43,86.0,50,100.0
+367,"chimpanzee, chimp, Pan troglodytes",50,43,86.0,48,96.0
+375,"colobus, colobus monkey",50,43,86.0,46,92.0
+401,"accordion, piano accordion, squeeze box",50,43,86.0,47,94.0
+426,barometer,50,43,86.0,48,96.0
+432,bassoon,50,43,86.0,48,96.0
+439,"bearskin, busby, shako",50,43,86.0,49,98.0
+486,"cello, violoncello",50,43,86.0,49,98.0
+561,forklift,50,43,86.0,49,98.0
+568,fur coat,50,43,86.0,49,98.0
+593,"harmonica, mouth organ, harp, mouth harp",50,43,86.0,49,98.0
+649,"megalith, megalithic structure",50,43,86.0,48,96.0
+670,"motor scooter, scooter",50,43,86.0,49,98.0
+682,obelisk,50,43,86.0,48,96.0
+716,"picket fence, paling",50,43,86.0,48,96.0
+732,"Polaroid camera, Polaroid Land camera",50,43,86.0,48,96.0
+736,"pool table, billiard table, snooker table",50,43,86.0,46,92.0
+757,"recreational vehicle, RV, R.V.",50,43,86.0,49,98.0
+763,"revolver, six-gun, six-shooter",50,43,86.0,50,100.0
+766,rotisserie,50,43,86.0,47,94.0
+768,rugby ball,50,43,86.0,47,94.0
+793,shower cap,50,43,86.0,48,96.0
+833,"submarine, pigboat, sub, U-boat",50,43,86.0,47,94.0
+840,"swab, swob, mop",50,43,86.0,49,98.0
+867,"trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi",50,43,86.0,48,96.0
+882,"vacuum, vacuum cleaner",50,43,86.0,46,92.0
+903,wig,50,43,86.0,47,94.0
+913,wreck,50,43,86.0,48,96.0
+922,menu,50,43,86.0,49,98.0
+934,"hotdog, hot dog, red hot",50,43,86.0,49,98.0
+940,spaghetti squash,50,43,86.0,49,98.0
+954,banana,50,43,86.0,50,100.0
+992,agaric,50,43,86.0,47,94.0
+16,bulbul,50,44,88.0,48,96.0
+20,"water ouzel, dipper",50,44,88.0,47,94.0
+31,"tree frog, tree-frog",50,44,88.0,50,100.0
+38,banded gecko,50,44,88.0,48,96.0
+50,"American alligator, Alligator mississipiensis",50,44,88.0,50,100.0
+53,"ringneck snake, ring-necked snake, ring snake",50,44,88.0,47,94.0
+97,drake,50,44,88.0,49,98.0
+110,"flatworm, platyhelminth",50,44,88.0,50,100.0
+115,"sea slug, nudibranch",50,44,88.0,49,98.0
+127,"white stork, Ciconia ciconia",50,44,88.0,49,98.0
+162,beagle,50,44,88.0,49,98.0
+190,"Sealyham terrier, Sealyham",50,44,88.0,48,96.0
+207,golden retriever,50,44,88.0,49,98.0
+208,Labrador retriever,50,44,88.0,48,96.0
+214,Gordon setter,50,44,88.0,46,92.0
+247,"Saint Bernard, St Bernard",50,44,88.0,49,98.0
+260,"chow, chow chow",50,44,88.0,49,98.0
+261,keeshond,50,44,88.0,50,100.0
+263,"Pembroke, Pembroke Welsh corgi",50,44,88.0,49,98.0
+289,"snow leopard, ounce, Panthera uncia",50,44,88.0,49,98.0
+324,cabbage butterfly,50,44,88.0,50,100.0
+327,"starfish, sea star",50,44,88.0,47,94.0
+328,sea urchin,50,44,88.0,49,98.0
+346,"water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",50,44,88.0,48,96.0
+347,bison,50,44,88.0,48,96.0
+366,"gorilla, Gorilla gorilla",50,44,88.0,50,100.0
+379,"howler monkey, howler",50,44,88.0,49,98.0
+399,abaya,50,44,88.0,49,98.0
+450,"bobsled, bobsleigh, bob",50,44,88.0,49,98.0
+471,cannon,50,44,88.0,47,94.0
+522,croquet ball,50,44,88.0,50,100.0
+533,"dishrag, dishcloth",50,44,88.0,50,100.0
+537,"dogsled, dog sled, dog sleigh",50,44,88.0,50,100.0
+547,electric locomotive,50,44,88.0,49,98.0
+548,entertainment center,50,44,88.0,50,100.0
+555,"fire engine, fire truck",50,44,88.0,46,92.0
+562,fountain,50,44,88.0,48,96.0
+570,"gasmask, respirator, gas helmet",50,44,88.0,47,94.0
+606,"iron, smoothing iron",50,44,88.0,46,92.0
+614,kimono,50,44,88.0,45,90.0
+621,"lawn mower, mower",50,44,88.0,48,96.0
+628,"liner, ocean liner",50,44,88.0,48,96.0
+680,nipple,50,44,88.0,46,92.0
+684,"ocarina, sweet potato",50,44,88.0,47,94.0
+687,"organ, pipe organ",50,44,88.0,48,96.0
+726,"plane, carpenter's plane, woodworking plane",50,44,88.0,47,94.0
+785,"seat belt, seatbelt",50,44,88.0,47,94.0
+832,"stupa, tope",50,44,88.0,47,94.0
+863,totem pole,50,44,88.0,50,100.0
+870,"tricycle, trike, velocipede",50,44,88.0,49,98.0
+918,"crossword puzzle, crossword",50,44,88.0,48,96.0
+952,fig,50,44,88.0,48,96.0
+957,pomegranate,50,44,88.0,50,100.0
+959,carbonara,50,44,88.0,47,94.0
+996,"hen-of-the-woods, hen of the woods, Polyporus frondosus, Grifola frondosa",50,44,88.0,47,94.0
+1,"goldfish, Carassius auratus",50,45,90.0,49,98.0
+14,"indigo bunting, indigo finch, indigo bird, Passerina cyanea",50,45,90.0,50,100.0
+41,"whiptail, whiptail lizard",50,45,90.0,49,98.0
+80,black grouse,50,45,90.0,48,96.0
+91,coucal,50,45,90.0,47,94.0
+93,hornbill,50,45,90.0,50,100.0
+105,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",50,45,90.0,48,96.0
+111,"nematode, nematode worm, roundworm",50,45,90.0,48,96.0
+140,"red-backed sandpiper, dunlin, Erolia alpina",50,45,90.0,50,100.0
+159,Rhodesian ridgeback,50,45,90.0,49,98.0
+177,"Scottish deerhound, deerhound",50,45,90.0,48,96.0
+182,Border terrier,50,45,90.0,48,96.0
+183,Kerry blue terrier,50,45,90.0,49,98.0
+216,"clumber, clumber spaniel",50,45,90.0,48,96.0
+218,Welsh springer spaniel,50,45,90.0,50,100.0
+244,Tibetan mastiff,50,45,90.0,50,100.0
+296,"ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",50,45,90.0,48,96.0
+299,"meerkat, mierkat",50,45,90.0,49,98.0
+355,llama,50,45,90.0,48,96.0
+362,badger,50,45,90.0,49,98.0
+363,armadillo,50,45,90.0,47,94.0
+365,"orangutan, orang, orangutang, Pongo pygmaeus",50,45,90.0,48,96.0
+397,"puffer, pufferfish, blowfish, globefish",50,45,90.0,48,96.0
+420,banjo,50,45,90.0,49,98.0
+475,car mirror,50,45,90.0,48,96.0
+512,"corkscrew, bottle screw",50,45,90.0,49,98.0
+552,"feather boa, boa",50,45,90.0,47,94.0
+574,golf ball,50,45,90.0,48,96.0
+583,guillotine,50,45,90.0,47,94.0
+610,"jersey, T-shirt, tee shirt",50,45,90.0,48,96.0
+659,mixing bowl,50,45,90.0,48,96.0
+704,parking meter,50,45,90.0,50,100.0
+719,"piggy bank, penny bank",50,45,90.0,48,96.0
+727,planetarium,50,45,90.0,50,100.0
+734,"police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria",50,45,90.0,49,98.0
+771,safe,50,45,90.0,46,92.0
+822,steel drum,50,45,90.0,47,94.0
+831,"studio couch, day bed",50,45,90.0,47,94.0
+847,"tank, army tank, armored combat vehicle, armoured combat vehicle",50,45,90.0,48,96.0
+850,"teddy, teddy bear",50,45,90.0,49,98.0
+853,"thatch, thatched roof",50,45,90.0,49,98.0
+873,triumphal arch,50,45,90.0,49,98.0
+878,typewriter keyboard,50,45,90.0,49,98.0
+936,head cabbage,50,45,90.0,49,98.0
+937,broccoli,50,45,90.0,49,98.0
+945,bell pepper,50,45,90.0,48,96.0
+965,burrito,50,45,90.0,49,98.0
+971,bubble,50,45,90.0,49,98.0
+994,"stinkhorn, carrion fungus",50,45,90.0,46,92.0
+17,jay,50,46,92.0,49,98.0
+82,"ruffed grouse, partridge, Bonasa umbellus",50,46,92.0,50,100.0
+83,"prairie chicken, prairie grouse, prairie fowl",50,46,92.0,48,96.0
+85,quail,50,46,92.0,47,94.0
+89,"sulphur-crested cockatoo, Kakatoe galerita, Cacatua galerita",50,46,92.0,50,100.0
+96,toucan,50,46,92.0,49,98.0
+98,"red-breasted merganser, Mergus serrator",50,46,92.0,49,98.0
+128,"black stork, Ciconia nigra",50,46,92.0,48,96.0
+132,"American egret, great white heron, Egretta albus",50,46,92.0,50,100.0
+141,"redshank, Tringa totanus",50,46,92.0,48,96.0
+160,"Afghan hound, Afghan",50,46,92.0,50,100.0
+164,bluetick,50,46,92.0,49,98.0
+174,"Norwegian elkhound, elkhound",50,46,92.0,50,100.0
+225,malinois,50,46,92.0,48,96.0
+228,komondor,50,46,92.0,48,96.0
+245,French bulldog,50,46,92.0,50,100.0
+267,standard poodle,50,46,92.0,49,98.0
+270,"white wolf, Arctic wolf, Canis lupus tundrarum",50,46,92.0,49,98.0
+274,"dhole, Cuon alpinus",50,46,92.0,49,98.0
+284,"Siamese cat, Siamese",50,46,92.0,50,100.0
+301,"ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",50,46,92.0,49,98.0
+308,fly,50,46,92.0,49,98.0
+317,leafhopper,50,46,92.0,50,100.0
+320,damselfly,50,46,92.0,50,100.0
+334,"porcupine, hedgehog",50,46,92.0,49,98.0
+336,marmot,50,46,92.0,47,94.0
+343,warthog,50,46,92.0,48,96.0
+354,"Arabian camel, dromedary, Camelus dromedarius",50,46,92.0,50,100.0
+370,"guenon, guenon monkey",50,46,92.0,49,98.0
+393,anemone fish,50,46,92.0,49,98.0
+417,balloon,50,46,92.0,48,96.0
+430,basketball,50,46,92.0,50,100.0
+448,birdhouse,50,46,92.0,49,98.0
+458,"brass, memorial tablet, plaque",50,46,92.0,50,100.0
+560,football helmet,50,46,92.0,48,96.0
+594,harp,50,46,92.0,49,98.0
+603,"horse cart, horse-cart",50,46,92.0,49,98.0
+612,"jinrikisha, ricksha, rickshaw",50,46,92.0,48,96.0
+646,"maze, labyrinth",50,46,92.0,46,92.0
+661,Model T,50,46,92.0,50,100.0
+672,mountain tent,50,46,92.0,48,96.0
+679,necklace,50,46,92.0,50,100.0
+688,"oscilloscope, scope, cathode-ray oscilloscope, CRO",50,46,92.0,49,98.0
+722,ping-pong ball,50,46,92.0,47,94.0
+779,school bus,50,46,92.0,50,100.0
+781,scoreboard,50,46,92.0,50,100.0
+801,snorkel,50,46,92.0,50,100.0
+812,space shuttle,50,46,92.0,49,98.0
+896,"washbasin, handbasin, washbowl, lavabo, wash-hand basin",50,46,92.0,49,98.0
+938,cauliflower,50,46,92.0,50,100.0
+946,cardoon,50,46,92.0,48,96.0
+948,Granny Smith,50,46,92.0,49,98.0
+983,scuba diver,50,46,92.0,49,98.0
+0,"tench, Tinca tinca",50,47,94.0,49,98.0
+10,"brambling, Fringilla montifringilla",50,47,94.0,50,100.0
+23,vulture,50,47,94.0,50,100.0
+28,"spotted salamander, Ambystoma maculatum",50,47,94.0,49,98.0
+29,"axolotl, mud puppy, Ambystoma mexicanum",50,47,94.0,49,98.0
+48,"Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis",50,47,94.0,50,100.0
+51,triceratops,50,47,94.0,49,98.0
+70,"harvestman, daddy longlegs, Phalangium opilio",50,47,94.0,49,98.0
+72,"black and gold garden spider, Argiope aurantia",50,47,94.0,49,98.0
+84,peacock,50,47,94.0,48,96.0
+87,"African grey, African gray, Psittacus erithacus",50,47,94.0,48,96.0
+94,hummingbird,50,47,94.0,49,98.0
+95,jacamar,50,47,94.0,48,96.0
+107,jellyfish,50,47,94.0,49,98.0
+109,brain coral,50,47,94.0,50,100.0
+116,"chiton, coat-of-mail shell, sea cradle, polyplacophore",50,47,94.0,49,98.0
+125,hermit crab,50,47,94.0,50,100.0
+131,"little blue heron, Egretta caerulea",50,47,94.0,50,100.0
+133,bittern,50,47,94.0,49,98.0
+144,pelican,50,47,94.0,50,100.0
+146,"albatross, mollymawk",50,47,94.0,49,98.0
+156,Blenheim spaniel,50,47,94.0,48,96.0
+169,"borzoi, Russian wolfhound",50,47,94.0,50,100.0
+178,Weimaraner,50,47,94.0,50,100.0
+181,Bedlington terrier,50,47,94.0,48,96.0
+203,West Highland white terrier,50,47,94.0,50,100.0
+215,Brittany spaniel,50,47,94.0,49,98.0
+234,Rottweiler,50,47,94.0,50,100.0
+253,basenji,50,47,94.0,50,100.0
+276,"hyena, hyaena",50,47,94.0,49,98.0
+279,"Arctic fox, white fox, Alopex lagopus",50,47,94.0,50,100.0
+283,Persian cat,50,47,94.0,50,100.0
+286,"cougar, puma, catamount, mountain lion, painter, panther, Felis concolor",50,47,94.0,48,96.0
+292,"tiger, Panthera tigris",50,47,94.0,50,100.0
+294,"brown bear, bruin, Ursus arctos",50,47,94.0,49,98.0
+300,tiger beetle,50,47,94.0,50,100.0
+306,rhinoceros beetle,50,47,94.0,49,98.0
+307,weevil,50,47,94.0,49,98.0
+316,"cicada, cicala",50,47,94.0,49,98.0
+322,"ringlet, ringlet butterfly",50,47,94.0,50,100.0
+332,"Angora, Angora rabbit",50,47,94.0,50,100.0
+340,zebra,50,47,94.0,49,98.0
+350,"ibex, Capra ibex",50,47,94.0,49,98.0
+361,"skunk, polecat, wood pussy",50,47,94.0,49,98.0
+372,baboon,50,47,94.0,50,100.0
+384,"indri, indris, Indri indri, Indri brevicaudatus",50,47,94.0,48,96.0
+387,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",50,47,94.0,48,96.0
+388,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",50,47,94.0,49,98.0
+396,lionfish,50,47,94.0,49,98.0
+404,airliner,50,47,94.0,50,100.0
+407,ambulance,50,47,94.0,49,98.0
+410,"apiary, bee house",50,47,94.0,48,96.0
+444,"bicycle-built-for-two, tandem bicycle, tandem",50,47,94.0,50,100.0
+496,Christmas stocking,50,47,94.0,50,100.0
+510,"container ship, containership, container vessel",50,47,94.0,49,98.0
+573,go-kart,50,47,94.0,50,100.0
+611,jigsaw puzzle,50,47,94.0,49,98.0
+625,lifeboat,50,47,94.0,48,96.0
+668,mosque,50,47,94.0,50,100.0
+701,"parachute, chute",50,47,94.0,49,98.0
+723,pinwheel,50,47,94.0,49,98.0
+739,potter's wheel,50,47,94.0,49,98.0
+783,screw,50,47,94.0,49,98.0
+802,snowmobile,50,47,94.0,50,100.0
+821,steel arch bridge,50,47,94.0,48,96.0
+829,"streetcar, tram, tramcar, trolley, trolley car",50,47,94.0,48,96.0
+900,water tower,50,47,94.0,49,98.0
+927,trifle,50,47,94.0,50,100.0
+933,cheeseburger,50,47,94.0,50,100.0
+956,custard apple,50,47,94.0,50,100.0
+989,"hip, rose hip, rosehip",50,47,94.0,49,98.0
+11,"goldfinch, Carduelis carduelis",50,48,96.0,50,100.0
+18,magpie,50,48,96.0,49,98.0
+25,"European fire salamander, Salamandra salamandra",50,48,96.0,49,98.0
+71,scorpion,50,48,96.0,49,98.0
+100,"black swan, Cygnus atratus",50,48,96.0,49,98.0
+130,flamingo,50,48,96.0,50,100.0
+135,"limpkin, Aramus pictus",50,48,96.0,49,98.0
+137,"American coot, marsh hen, mud hen, water hen, Fulica americana",50,48,96.0,50,100.0
+138,bustard,50,48,96.0,50,100.0
+143,"oystercatcher, oyster catcher",50,48,96.0,49,98.0
+157,papillon,50,48,96.0,48,96.0
+195,"Boston bull, Boston terrier",50,48,96.0,50,100.0
+229,"Old English sheepdog, bobtail",50,48,96.0,49,98.0
+251,"dalmatian, coach dog, carriage dog",50,48,96.0,50,100.0
+258,"Samoyed, Samoyede",50,48,96.0,50,100.0
+262,Brabancon griffon,50,48,96.0,50,100.0
+268,Mexican hairless,50,48,96.0,50,100.0
+293,"cheetah, chetah, Acinonyx jubatus",50,48,96.0,49,98.0
+323,"monarch, monarch butterfly, milkweed butterfly, Danaus plexippus",50,48,96.0,48,96.0
+325,"sulphur butterfly, sulfur butterfly",50,48,96.0,50,100.0
+392,"rock beauty, Holocanthus tricolor",50,48,96.0,49,98.0
+425,barn,50,48,96.0,48,96.0
+476,"carousel, carrousel, merry-go-round, roundabout, whirligig",50,48,96.0,50,100.0
+491,"chain saw, chainsaw",50,48,96.0,50,100.0
+500,cliff dwelling,50,48,96.0,50,100.0
+518,crash helmet,50,48,96.0,49,98.0
+528,"dial telephone, dial phone",50,48,96.0,49,98.0
+576,gondola,50,48,96.0,50,100.0
+604,hourglass,50,48,96.0,49,98.0
+607,jack-o'-lantern,50,48,96.0,49,98.0
+640,manhole cover,50,48,96.0,49,98.0
+694,"paddlewheel, paddle wheel",50,48,96.0,50,100.0
+713,photocopier,50,48,96.0,50,100.0
+755,"radio telescope, radio reflector",50,48,96.0,48,96.0
+800,"slot, one-armed bandit",50,48,96.0,49,98.0
+805,soccer ball,50,48,96.0,49,98.0
+814,speedboat,50,48,96.0,50,100.0
+816,spindle,50,48,96.0,50,100.0
+886,vending machine,50,48,96.0,49,98.0
+890,volleyball,50,48,96.0,50,100.0
+915,yurt,50,48,96.0,50,100.0
+953,"pineapple, ananas",50,48,96.0,49,98.0
+955,"jackfruit, jak, jack",50,48,96.0,49,98.0
+974,geyser,50,48,96.0,50,100.0
+991,coral fungus,50,48,96.0,48,96.0
+9,"ostrich, Struthio camelus",50,49,98.0,50,100.0
+12,"house finch, linnet, Carpodacus mexicanus",50,49,98.0,50,100.0
+19,chickadee,50,49,98.0,50,100.0
+22,"bald eagle, American eagle, Haliaeetus leucocephalus",50,49,98.0,50,100.0
+24,"great grey owl, great gray owl, Strix nebulosa",50,49,98.0,49,98.0
+69,trilobite,50,49,98.0,50,100.0
+76,tarantula,50,49,98.0,50,100.0
+88,macaw,50,49,98.0,49,98.0
+90,lorikeet,50,49,98.0,50,100.0
+92,bee eater,50,49,98.0,50,100.0
+129,spoonbill,50,49,98.0,50,100.0
+136,"European gallinule, Porphyrio porphyrio",50,49,98.0,50,100.0
+145,"king penguin, Aptenodytes patagonica",50,49,98.0,49,98.0
+148,"killer whale, killer, orca, grampus, sea wolf, Orcinus orca",50,49,98.0,50,100.0
+254,"pug, pug-dog",50,49,98.0,50,100.0
+259,Pomeranian,50,49,98.0,50,100.0
+291,"lion, king of beasts, Panthera leo",50,49,98.0,50,100.0
+326,"lycaenid, lycaenid butterfly",50,49,98.0,50,100.0
+339,sorrel,50,49,98.0,49,98.0
+344,"hippopotamus, hippo, river horse, Hippopotamus amphibius",50,49,98.0,50,100.0
+351,hartebeest,50,49,98.0,50,100.0
+364,"three-toed sloth, ai, Bradypus tridactylus",50,49,98.0,49,98.0
+466,"bullet train, bullet",50,49,98.0,50,100.0
+535,"disk brake, disc brake",50,49,98.0,50,100.0
+565,freight car,50,49,98.0,50,100.0
+569,"garbage truck, dustcart",50,49,98.0,49,98.0
+645,maypole,50,49,98.0,50,100.0
+685,"odometer, hodometer, mileometer, milometer",50,49,98.0,50,100.0
+820,steam locomotive,50,49,98.0,50,100.0
+874,"trolleybus, trolley coach, trackless trolley",50,49,98.0,50,100.0
+984,rapeseed,50,49,98.0,50,100.0
+985,daisy,50,49,98.0,50,100.0
+988,acorn,50,49,98.0,50,100.0
+990,"buckeye, horse chestnut, conker",50,49,98.0,50,100.0
+993,gyromitra,50,49,98.0,49,98.0
+13,"junco, snowbird",50,50,100.0,50,100.0
+15,"robin, American robin, Turdus migratorius",50,50,100.0,50,100.0
+102,"echidna, spiny anteater, anteater",50,50,100.0,50,100.0
+139,"ruddy turnstone, Arenaria interpres",50,50,100.0,50,100.0
+217,"English springer, English springer spaniel",50,50,100.0,50,100.0
+239,Bernese mountain dog,50,50,100.0,50,100.0
+255,Leonberg,50,50,100.0,50,100.0
+275,"African hunting dog, hyena dog, Cape hunting dog, Lycaon pictus",50,50,100.0,50,100.0
+321,admiral,50,50,100.0,50,100.0
+333,hamster,50,50,100.0,50,100.0
+376,"proboscis monkey, Nasalis larvatus",50,50,100.0,50,100.0
+472,canoe,50,50,100.0,50,100.0
+554,fireboat,50,50,100.0,50,100.0
+916,"web site, website, internet site, site",50,50,100.0,50,100.0
+986,"yellow lady's slipper, yellow lady-slipper, Cypripedium calceolus, Cypripedium parviflorum",50,50,100.0,50,100.0
+995,earthstar,50,50,100.0,50,100.0

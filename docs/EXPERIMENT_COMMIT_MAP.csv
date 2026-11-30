@@ -1,0 +1,5 @@
+Experiment,Config,Change,Commit,Commit_Date
+Baseline,baseline_2node.yaml,ResNet50 baseline,2012b68f650c0d3f3f0d23de477fe7c7084f09f0,2026-11-12 00:22:34
+E1, E1_label_smoothing.yaml,Label Smoothing 0.1,71f016846fa069607b47be8f37da75835cb9302e,2026-11-13 09:13:23
+E2,E2_mixup.yaml,Mixup alpha 0.2,71f016846fa069607b47be8f37da75835cb9302e,2026-11-13 09:13:23
+E3,E3_combined.yaml,Label Smoothing 0.1 + Mixup 0.2,71f016846fa069607b47be8f37da75835cb9302e,2026-11-13 09:13:23

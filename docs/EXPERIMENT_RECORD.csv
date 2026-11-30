@@ -1,0 +1,5 @@
+Experiment,Model,Change,Seed,GPUs,Epochs,Training_Duration,Validation_Samples,Top1,Top5,Commit
+Baseline,ResNet50,No regularization,2026,16xA100-80GB,90,293.7 min (metrics timestamp span),50000,76.934,93.354,2012b68f650c0d3f3f0d23de477fe7c7084f09f0
+E1,ResNet50,Label Smoothing 0.1,2026,16xA100-80GB,90,292.9 min (metrics timestamp span),50000,77.158,93.520,71f016846fa069607b47be8f37da75835cb9302e
+E2,ResNet50,Mixup alpha 0.2,2026,16xA100-80GB,90,290.2 min (metrics timestamp span),50000,76.840,93.506,71f016846fa069607b47be8f37da75835cb9302e
+E3,ResNet50,Label Smoothing 0.1 + Mixup 0.2,2026,16xA100-80GB,90,297.4 min (metrics timestamp span),50000,76.932,93.546,71f016846fa069607b47be8f37da75835cb9302e

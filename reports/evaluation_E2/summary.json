@@ -1,0 +1,11 @@
+{
+  "experiment": "E2",
+  "checkpoint_epoch": 90,
+  "samples": 50000,
+  "top1_accuracy": 76.84,
+  "top5_accuracy": 93.506,
+  "elapsed_seconds": 50.48786676203599,
+  "throughput_images_per_second": 990.3369503739294,
+  "misclassified_samples": 11580,
+  "classes": 1000
+}

@@ -1,0 +1,25 @@
+rank,image_index,image_file,true_id,true_class,predicted_id,predicted_class,top1_score_percent,top5_correct
+1,35079,01_index_35079.jpg,438,beaker,722,ping-pong ball,99.954,False
+2,31605,02_index_31605.jpg,462,broom,840,"swab, swob, mop",99.9121,True
+3,45140,03_index_45140.jpg,696,paintbrush,738,"pot, flowerpot",99.8978,False
+4,20713,04_index_20713.jpg,600,"hook, claw",584,hair slide,99.8176,True
+5,43867,05_index_43867.jpg,733,pole,758,reel,99.7276,True
+6,38496,06_index_38496.jpg,187,Yorkshire terrier,852,tennis ball,99.7176,True
+7,3648,07_index_3648.jpg,506,"coil, spiral, volute, whorl, helix",703,park bench,99.6545,False
+8,39524,08_index_39524.jpg,721,pillow,455,bottlecap,99.6398,False
+9,28263,09_index_28263.jpg,906,Windsor tie,785,"seat belt, seatbelt",99.6385,False
+10,12434,10_index_12434.jpg,683,"oboe, hautboy, hautbois",558,"flute, transverse flute",99.6362,True
+11,20790,11_index_20790.jpg,753,radiator,581,"grille, radiator grille",99.6182,True
+12,26832,12_index_26832.jpg,919,street sign,489,chainlink fence,99.6159,True
+13,21509,13_index_21509.jpg,806,sock,496,Christmas stocking,99.6105,True
+14,9408,14_index_9408.jpg,282,tiger cat,797,sleeping bag,99.5806,True
+15,11954,15_index_11954.jpg,32,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",31,"tree frog, tree-frog",99.5555,True
+16,8888,16_index_8888.jpg,599,honeycomb,410,"apiary, bee house",99.5375,True
+17,15992,17_index_15992.jpg,714,"pick, plectrum, plectron",402,acoustic guitar,99.5157,True
+18,15186,18_index_15186.jpg,868,tray,455,bottlecap,99.4906,False
+19,29447,19_index_29447.jpg,947,mushroom,994,"stinkhorn, carrion fungus",99.4071,False
+20,25129,20_index_25129.jpg,798,"slide rule, slipstick",769,"rule, ruler",99.3653,True
+21,23226,21_index_23226.jpg,798,"slide rule, slipstick",769,"rule, ruler",99.3568,True
+22,5095,22_index_5095.jpg,126,isopod,712,Petri dish,99.3505,False
+23,11098,23_index_11098.jpg,419,Band Aid,719,"piggy bank, penny bank",99.3491,True
+24,49319,24_index_49319.jpg,714,"pick, plectrum, plectron",402,acoustic guitar,99.3432,True

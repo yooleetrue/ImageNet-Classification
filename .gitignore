@@ -9,3 +9,11 @@ logs/
 results/
 
 /code/
+
+# Generated packages
+/dist/
+
+# Temporary backups
+*.bak
+*.failed_patch_backup
+scripts/serve_package.py

@@ -1,0 +1,11 @@
+{
+  "experiment": "baseline",
+  "checkpoint_epoch": 90,
+  "samples": 50000,
+  "top1_accuracy": 76.934,
+  "top5_accuracy": 93.354,
+  "elapsed_seconds": 51.66724184900522,
+  "throughput_images_per_second": 967.7311621572978,
+  "misclassified_samples": 11533,
+  "classes": 1000
+}

@@ -1,0 +1,25 @@
+rank,image_index,image_file,true_id,true_class,predicted_id,predicted_class,top1_score_percent,top5_correct
+1,20713,01_index_20713.jpg,600,"hook, claw",584,hair slide,99.9312,True
+2,18756,02_index_18756.jpg,634,"lumbermill, sawmill",958,hay,99.7786,True
+3,21509,03_index_21509.jpg,806,sock,496,Christmas stocking,99.6294,True
+4,20790,04_index_20790.jpg,753,radiator,581,"grille, radiator grille",99.6097,True
+5,26832,05_index_26832.jpg,919,street sign,489,chainlink fence,99.5743,False
+6,35079,06_index_35079.jpg,438,beaker,722,ping-pong ball,99.5204,False
+7,10979,07_index_10979.jpg,501,cloak,903,wig,99.4081,False
+8,427,08_index_427.jpg,413,"assault rifle, assault gun",439,"bearskin, busby, shako",99.3339,False
+9,26616,09_index_26616.jpg,663,monastery,887,vestment,99.3276,False
+10,45140,10_index_45140.jpg,696,paintbrush,738,"pot, flowerpot",99.2652,False
+11,38496,11_index_38496.jpg,187,Yorkshire terrier,852,tennis ball,99.2377,True
+12,31605,12_index_31605.jpg,462,broom,840,"swab, swob, mop",99.142,True
+13,30468,13_index_30468.jpg,799,sliding door,894,"wardrobe, closet, press",99.0338,False
+14,9408,14_index_9408.jpg,282,tiger cat,797,sleeping bag,98.9986,True
+15,29165,15_index_29165.jpg,285,Egyptian cat,284,"Siamese cat, Siamese",98.6297,True
+16,41031,16_index_41031.jpg,731,"plunger, plumber's helper",463,"bucket, pail",98.6043,True
+17,43688,17_index_43688.jpg,764,rifle,715,pickelhaube,98.5535,True
+18,13234,18_index_13234.jpg,467,"butcher shop, meat market",762,"restaurant, eating house, eating place, eatery",98.5229,False
+19,8461,19_index_8461.jpg,890,volleyball,852,tennis ball,98.516,True
+20,28263,20_index_28263.jpg,906,Windsor tie,785,"seat belt, seatbelt",98.4695,False
+21,39577,21_index_39577.jpg,643,mask,863,totem pole,98.2264,True
+22,17516,22_index_17516.jpg,797,sleeping bag,672,mountain tent,98.2215,True
+23,5748,23_index_5748.jpg,923,plate,928,"ice cream, icecream",98.2094,False
+24,7781,24_index_7781.jpg,876,"tub, vat",608,"jean, blue jean, denim",98.1959,False

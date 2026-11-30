@@ -1,0 +1,31 @@
+{
+  "python": "3.12.12",
+  "platform": "Linux-5.4.250-2-velinux1u1-amd64-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.10.0",
+    "torchvision": "0.25.0",
+    "streamlit": "1.67.0",
+    "plotly": "7.1.0",
+    "pandas": "2.3.2",
+    "pyarrow": "21.0.0",
+    "Pillow": "11.0.0",
+    "PyYAML": "6.0.2",
+    "protobuf": "6.33.6",
+    "matplotlib": "3.10.6",
+    "python-docx": "1.2.0",
+    "reportlab": "5.1.0"
+  },
+  "torch_cuda": "12.8",
+  "cuda_available": true,
+  "visible_gpu_count": 8,
+  "visible_gpus": [
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100-SXM4-80GB"
+  ]
+}

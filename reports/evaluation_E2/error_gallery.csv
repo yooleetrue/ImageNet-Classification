@@ -1,0 +1,25 @@
+rank,image_index,image_file,true_id,true_class,predicted_id,predicted_class,top1_score_percent,top5_correct
+1,39524,01_index_39524.jpg,721,pillow,455,bottlecap,99.9974,True
+2,21509,02_index_21509.jpg,806,sock,496,Christmas stocking,99.9935,True
+3,45140,03_index_45140.jpg,696,paintbrush,738,"pot, flowerpot",99.9882,False
+4,31605,04_index_31605.jpg,462,broom,840,"swab, swob, mop",99.9877,True
+5,35079,05_index_35079.jpg,438,beaker,722,ping-pong ball,99.9712,False
+6,5748,06_index_5748.jpg,923,plate,928,"ice cream, icecream",99.9295,False
+7,11098,07_index_11098.jpg,419,Band Aid,719,"piggy bank, penny bank",99.9236,False
+8,34916,08_index_34916.jpg,770,running shoe,788,"shoe shop, shoe-shop, shoe store",99.9212,False
+9,40957,09_index_40957.jpg,677,nail,783,screw,99.9177,True
+10,28748,10_index_28748.jpg,542,drumstick,714,"pick, plectrum, plectron",99.9008,True
+11,15189,11_index_15189.jpg,968,cup,659,mixing bowl,99.8827,True
+12,11954,12_index_11954.jpg,32,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",31,"tree frog, tree-frog",99.8652,True
+13,37515,13_index_37515.jpg,116,"chiton, coat-of-mail shell, sea cradle, polyplacophore",329,"sea cucumber, holothurian",99.8142,True
+14,32862,14_index_32862.jpg,634,"lumbermill, sawmill",489,chainlink fence,99.8138,False
+15,39325,15_index_39325.jpg,271,"red wolf, maned wolf, Canis rufus, Canis niger",274,"dhole, Cuon alpinus",99.8067,True
+16,43688,16_index_43688.jpg,764,rifle,715,pickelhaube,99.7765,True
+17,15445,17_index_15445.jpg,478,carton,519,crate,99.7745,False
+18,23226,18_index_23226.jpg,798,"slide rule, slipstick",769,"rule, ruler",99.7674,True
+19,6088,19_index_6088.jpg,729,plate rack,534,"dishwasher, dish washer, dishwashing machine",99.7666,True
+20,40496,20_index_40496.jpg,488,chain,616,knot,99.7598,False
+21,8014,21_index_8014.jpg,883,vase,739,potter's wheel,99.7427,True
+22,43841,22_index_43841.jpg,519,crate,410,"apiary, bee house",99.7382,True
+23,27881,23_index_27881.jpg,911,"wool, woolen, woollen",474,cardigan,99.7358,True
+24,23678,24_index_23678.jpg,675,moving van,867,"trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi",99.7301,True

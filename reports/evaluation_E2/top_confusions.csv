@@ -1,0 +1,101 @@
+true_id,true_class,predicted_id,predicted_class,count
+620,"laptop, laptop computer",681,"notebook, notebook computer",31
+638,maillot,639,"maillot, tank suit",25
+744,"projectile, missile",657,missile,24
+400,"academic gown, academic robe, judge's robe",667,mortarboard,23
+68,"sidewinder, horned rattlesnake, Crotalus cerastes",66,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",22
+998,"ear, spike, capitulum",987,corn,22
+482,cassette player,848,tape player,20
+876,"tub, vat",435,"bathtub, bathing tub, bath, tub",20
+461,"breastplate, aegis, egis",524,cuirass,19
+987,corn,998,"ear, spike, capitulum",19
+435,"bathtub, bathing tub, bath, tub",876,"tub, vat",18
+947,mushroom,992,agaric,18
+46,"green lizard, Lacerta viridis",40,"American chameleon, anole, Anolis carolinensis",17
+250,Siberian husky,248,"Eskimo dog, husky",17
+358,"polecat, fitch, foulmart, foumart, Mustela putorius",359,"black-footed ferret, ferret, Mustela nigripes",17
+639,"maillot, tank suit",638,maillot,17
+40,"American chameleon, anole, Anolis carolinensis",46,"green lizard, Lacerta viridis",16
+240,Appenzeller,238,Greater Swiss Mountain dog,16
+282,tiger cat,281,"tabby, tabby cat",16
+348,"ram, tup",349,"bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis",16
+810,space bar,508,"computer keyboard, keypad",16
+312,cricket,311,"grasshopper, hopper",15
+349,"bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis",348,"ram, tup",15
+422,barbell,543,dumbbell,15
+504,coffee mug,968,cup,15
+836,sunglass,837,"sunglasses, dark glasses, shades",15
+36,terrapin,35,mud turtle,14
+73,"barn spider, Araneus cavaticus",74,"garden spider, Aranea diademata",14
+277,"red fox, Vulpes vulpes",278,"kit fox, Vulpes macrotis",14
+356,weasel,358,"polecat, fitch, foulmart, foumart, Mustela putorius",14
+380,"titi, titi monkey",382,"squirrel monkey, Saimiri sciureus",14
+385,"Indian elephant, Elephas maximus",101,tusker,14
+488,chain,679,necklace,14
+577,"gong, tam-tam",494,"chime, bell, gong",14
+657,missile,744,"projectile, missile",14
+782,"screen, CRT screen",664,monitor,14
+167,English foxhound,166,"Walker hound, Walker foxhound",13
+266,miniature poodle,265,toy poodle,13
+282,tiger cat,292,"tiger, Panthera tigris",13
+311,"grasshopper, hopper",312,cricket,13
+516,cradle,431,bassinet,13
+810,space bar,878,typewriter keyboard,13
+66,"horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",68,"sidewinder, horned rattlesnake, Crotalus cerastes",12
+74,"garden spider, Aranea diademata",72,"black and gold garden spider, Argiope aurantia",12
+304,"leaf beetle, chrysomelid",301,"ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",12
+493,"chiffonier, commode",894,"wardrobe, closet, press",12
+579,"grand piano, grand",881,"upright, upright piano",12
+590,"hand-held computer, hand-held microcomputer",487,"cellular telephone, cellular phone, cellphone, cell, mobile phone",12
+838,"sunscreen, sunblock, sun blocker",631,lotion,12
+846,table lamp,619,"lampshade, lamp shade",12
+899,water jug,725,"pitcher, ewer",12
+906,Windsor tie,834,"suit, suit of clothes",12
+925,consomme,809,soup bowl,12
+55,"green snake, grass snake",64,green mamba,11
+241,EntleBucher,240,Appenzeller,11
+248,"Eskimo dog, husky",250,Siberian husky,11
+264,"Cardigan, Cardigan Welsh corgi",263,"Pembroke, Pembroke Welsh corgi",11
+353,gazelle,352,"impala, Aepyceros melampus",11
+402,acoustic guitar,819,stage,11
+423,barber chair,424,barbershop,11
+524,cuirass,461,"breastplate, aegis, egis",11
+673,"mouse, computer mouse",527,desktop computer,11
+691,oxygen mask,570,"gasmask, respirator, gas helmet",11
+909,wok,926,"hot pot, hotpot",11
+939,"zucchini, courgette",943,"cucumber, cuke",11
+86,partridge,82,"ruffed grouse, partridge, Bonasa umbellus",10
+231,collie,232,Border collie,10
+240,Appenzeller,241,EntleBucher,10
+341,"hog, pig, grunter, squealer, Sus scrofa",342,"wild boar, boar, Sus scrofa",10
+345,ox,690,oxcart,10
+409,analog clock,892,wall clock,10
+526,desk,527,desktop computer,10
+664,monitor,527,desktop computer,10
+681,"notebook, notebook computer",620,"laptop, laptop computer",10
+702,"parallel bars, bars",602,"horizontal bar, high bar",10
+742,printer,713,photocopier,10
+817,"sports car, sport car",751,"racer, race car, racing car",10
+826,"stopwatch, stop watch",531,digital watch,10
+841,sweatshirt,474,cardigan,10
+871,trimaran,484,catamaran,10
+27,eft,26,"common newt, Triturus vulgaris",9
+32,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",31,"tree frog, tree-frog",9
+64,green mamba,55,"green snake, grass snake",9
+120,fiddler crab,119,"rock crab, Cancer irroratus",9
+158,toy terrier,151,Chihuahua,9
+165,black-and-tan coonhound,236,"Doberman, Doberman pinscher",9
+167,English foxhound,162,beagle,9
+179,"Staffordshire bullterrier, Staffordshire bull terrier",180,"American Staffordshire terrier, Staffordshire terrier, American pit bull terrier, pit bull terrier",9
+188,wire-haired fox terrier,189,Lakeland terrier,9
+230,"Shetland sheepdog, Shetland sheep dog, Shetland",231,collie,9
+271,"red wolf, maned wolf, Canis rufus, Canis niger",272,"coyote, prairie wolf, brush wolf, Canis latrans",9
+278,"kit fox, Vulpes macrotis",277,"red fox, Vulpes vulpes",9
+386,"African elephant, Loxodonta africana",101,tusker,9
+527,desktop computer,664,monitor,9
+622,"lens cap, lens cover",759,reflex camera,9
+656,minivan,436,"beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",9
+808,sombrero,515,"cowboy hat, ten-gallon hat",9
+839,suspension bridge,718,pier,9
+856,"thresher, thrasher, threshing machine",595,"harvester, reaper",9
+908,wing,404,airliner,9

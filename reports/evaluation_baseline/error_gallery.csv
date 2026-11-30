@@ -1,0 +1,25 @@
+rank,image_index,image_file,true_id,true_class,predicted_id,predicted_class,top1_score_percent,top5_correct
+1,28748,01_index_28748.jpg,542,drumstick,714,"pick, plectrum, plectron",100.0,True
+2,39641,02_index_39641.jpg,463,"bucket, pail",429,baseball,99.9999,False
+3,45140,03_index_45140.jpg,696,paintbrush,738,"pot, flowerpot",99.9998,False
+4,427,04_index_427.jpg,413,"assault rifle, assault gun",439,"bearskin, busby, shako",99.9997,False
+5,8777,05_index_8777.jpg,673,"mouse, computer mouse",674,mousetrap,99.9994,True
+6,31605,06_index_31605.jpg,462,broom,840,"swab, swob, mop",99.9993,True
+7,11098,07_index_11098.jpg,419,Band Aid,719,"piggy bank, penny bank",99.9982,True
+8,21465,08_index_21465.jpg,109,brain coral,328,sea urchin,99.9978,True
+9,44987,09_index_44987.jpg,601,"hoopskirt, crinoline",594,harp,99.9973,False
+10,26616,10_index_26616.jpg,663,monastery,887,vestment,99.9944,False
+11,20790,11_index_20790.jpg,753,radiator,581,"grille, radiator grille",99.9943,True
+12,11848,12_index_11848.jpg,683,"oboe, hautboy, hautbois",558,"flute, transverse flute",99.9941,True
+13,9235,13_index_9235.jpg,728,plastic bag,523,crutch,99.9939,False
+14,23696,14_index_23696.jpg,881,"upright, upright piano",579,"grand piano, grand",99.9925,True
+15,33342,15_index_33342.jpg,79,centipede,506,"coil, spiral, volute, whorl, helix",99.9905,True
+16,23226,16_index_23226.jpg,798,"slide rule, slipstick",769,"rule, ruler",99.9898,True
+17,43688,17_index_43688.jpg,764,rifle,715,pickelhaube,99.9882,False
+18,20713,18_index_20713.jpg,600,"hook, claw",584,hair slide,99.9866,True
+19,36026,19_index_36026.jpg,716,"picket fence, paling",552,"feather boa, boa",99.9858,True
+20,20898,20_index_20898.jpg,387,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",388,"giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",99.9851,True
+21,30580,21_index_30580.jpg,708,"pedestal, plinth, footstall",873,triumphal arch,99.9837,True
+22,29457,22_index_29457.jpg,753,radiator,807,"solar dish, solar collector, solar furnace",99.9836,True
+23,6381,23_index_6381.jpg,683,"oboe, hautboy, hautbois",558,"flute, transverse flute",99.9816,True
+24,47021,24_index_47021.jpg,47,"African chameleon, Chamaeleo chamaeleon",42,agama,99.9782,False
